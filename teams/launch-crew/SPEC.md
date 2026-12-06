@@ -1,7 +1,7 @@
 # THE LAUNCH CREW — Team Spec v1
 
 **Product:** A five-bot launch team for DuskBot, delivered as one importable team file.
-**Format:** This spec is the source asset. The importable file (`launch-crew.yaml`, DuskBot team format) is compiled from it. If the format ever changes, the spec is what we recompile from.
+**Format:** This spec is the source asset. The importable files are compiled from it. If a format ever changes, the spec is what we recompile from. Compiled artifacts: `team.md` — the BotMRR Markdown playbook (botmrr: 1 frontmatter + readable blueprint); this is what DuskBot's "Load from GitHub" accepts (Markdown playbook or JSON only — verified live Dec 6, 2026, through the server's own loader) and what a buyer pastes to any Chief of Staff. `launch-crew.yaml` — DuskBot's team-export format (version: 1, teams + bots); loads via the file-drop import, not the GitHub link.
 **Status:** Draft for TC's ruling — roster, names, and price are his call.
 **Drafted:** Dec 6, 2026, by Carmen.
 
@@ -77,6 +77,6 @@ Finds the rooms the launch should be in: podcasts, newsletters, communities, aff
 
 ## Compile notes
 
-- `launch-crew.yaml` (alongside this spec) is the import draft in DuskBot's team format (`version: 1`, teams + bots with name/title/description/soul), compiled from the roster and souls in this spec.
+- `team.md` (alongside this spec) is the primary import file: the BotMRR Markdown playbook compiled from this spec, verified end-to-end through DuskBot's GitHub loader. `launch-crew.yaml` is the same crew in DuskBot's team-export format, for the file-drop import.
 - Bot souls in the YAML are the shipping text — edit them here in the spec first, then recompile, so the spec never drifts from the file.
 - Models are left to the buyer's DuskBot defaults on import; the file carries no API keys and no credentials, ever.
